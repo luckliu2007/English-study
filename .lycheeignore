@@ -27,3 +27,7 @@ https://english-e-reader\.net/.*
 ^https?://www\.bjnews\.com\.cn/
 # 夏威夷大学 NFLRC（Reading in a Foreign Language 期刊页面）：2026-10-27 CI 中间歇性超时，本机访问正常
 ^https?://(www\.)?nflrc\.hawaii\.edu/
+# Project Gutenberg：2026-11-23 起整站显示官方维护页“Temporarily Down for Maintenance”（503，浏览器访问同样如此）；恢复后删除本行
+https://www\.gutenberg\.org/.*
+# Internet TESL Journal 对话问题库：2026-11-23 起连接超时，浏览器也打不开，原因不明（见 ROADMAP 持续跟踪）；恢复后删除本行
+http://iteslj\.org/.*
