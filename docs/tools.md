@@ -32,7 +32,7 @@
 | [zyronon/TypeWords](https://github.com/zyronon/TypeWords) | 词汇、文章、打字练习结合 |
 | [青简 Qingjian](https://github.com/qingjian-team/qingjian) | 开源拼音输入法，候选词旁显示英语译词，日常打字顺带积累词汇（macOS/Windows 测试版） |
 | [每日英语听力](https://www.eudic.net/mobile/ting.aspx) | 听力生词和欧路词典联动，适合国内手机端 |
-| [Notion](https://www.notion.so/) | 建立表达库、错题本和学习日志 |
+| [Notion](https://www.notion.com/) | 建立表达库、错题本和学习日志 |
 | [Obsidian](https://obsidian.md/) | 本地知识库和长期积累 |
 
 ## AI 辅助

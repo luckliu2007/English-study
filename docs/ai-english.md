@@ -12,9 +12,9 @@ AI 对话工具是目前最容易获得的英语陪练：无限耐心、随时�
 | [DeepSeek](https://www.deepseek.com/) | 国内直接可用，免费额度充足 |
 | [Kimi](https://www.kimi.com/) | 国内直接可用，长文档阅读和讲解方便 |
 | [豆包](https://www.doubao.com/) | 国内直接可用，App 支持语音通话练口语 |
-| [通义](https://tongyi.aliyun.com/) | 国内直接可用，配合阿里系工具顺手 |
+| [千问（原通义）](https://qianwen.aliyun.com/) | 国内直接可用，配合阿里系工具顺手 |
 
-选择建议：国内网络优先用 DeepSeek / Kimi / 豆包 / 通义；能稳定访问海外服务再考虑 ChatGPT / Claude / Gemini。工具之间差别远小于「每天是否真的开口和动笔」。
+选择建议：国内网络优先用 DeepSeek / Kimi / 豆包 / 千问；能稳定访问海外服务再考虑 ChatGPT / Claude / Gemini。工具之间差别远小于「每天是否真的开口和动笔」。
 
 ## 2025–2026 新功能：AI 的“学习模式”
 
@@ -73,7 +73,7 @@ AI 对话工具是目前最容易获得的英语陪练：无限耐心、随时�
 1. **ChatGPT**：Explore GPTs → Create → 把 `p-tutor-persona` 的 `prompt`（替换 `[level]` 为自己的等级）粘进 Instructions。
 2. **Claude**：新建 Project → Project instructions → 同样粘贴，之后这个 Project 里的每次对话都会带着这个人设。
 3. **Gemini**：Gems → New Gem → Instructions 里粘贴。
-4. **国内工具**（豆包 / Kimi / 通义 / DeepSeek）：多数支持"角色/记忆"或"系统提示词"设置，同样粘贴；如果不支持，就把这段话固定存成一个 Snippet，每次对话开头粘一次。
+4. **国内工具**（豆包 / Kimi / 千问 / DeepSeek）：多数支持"角色/记忆"或"系统提示词"设置，同样粘贴；如果不支持，就把这段话固定存成一个 Snippet，每次对话开头粘一次。
 
 配置好之后，每周用 `p-tutor-weekly-diagnostic` 把打卡记录喂给它，输出可以直接抄进 [周复盘模板](../templates/weekly-review.md)。
 
