@@ -16,7 +16,7 @@
 
 ## AI 听说与沉浸式输入（2026 新增）
 
-2025–2026 年最活跃的一批开源英语学习项目都内置了 AI：自动转写字幕、逐句讲解、跟读打分。下面四个均已核实 2026-09 以后仍在更新。
+2025–2026 年最活跃的一批开源英语学习项目都内置了 AI：自动转写字幕、逐句讲解、跟读打分。下面五个均已核实 2026-09 以后仍在更新。
 
 | 项目 | 适合场景 | 推荐理由 |
 | --- | --- | --- |
@@ -24,6 +24,7 @@
 | [mengxi-ream/read-frog](https://github.com/mengxi-ream/read-frog) | 网页阅读、生词积累 | 开源浏览器扩展（“陪读蛙”），读英文网页、YouTube/Netflix 字幕时 AI 翻译并按你的水平讲解，生词直接做成闪卡按 FSRS 间隔复习 |
 | [umlx5h/LLPlayer](https://github.com/umlx5h/LLPlayer) | 看剧、看视频学英语 | 面向语言学习的 Windows 播放器：双字幕、AI 生成字幕（本地 Whisper）、实时翻译、点词查词 |
 | [Talljack/echo-type](https://github.com/Talljack/echo-type) | 同一材料练听说读写 | 开源听说读写一体练习工具（网页版 [echo-type.app](https://echo-type.app) 和 macOS / Windows / Linux 桌面版），导入文章、YouTube 或自建词表后，用同一份材料做听读、跟读打分、对照中文阅读和逐句打字；带 CEFR 定级和 FSRS 复习，AI 功能需自备 API Key，不登录也能本地使用 |
+| [joeseesun/subcast](https://github.com/joeseesun/subcast) | 听播客、看 YouTube 学英语 | 桌面 App（“声渡”，macOS / Windows / Linux）：订阅 YouTube 频道、Apple Podcasts、小宇宙或 RSS，自动生成双语字幕（优先用官方字幕，没有就用本机语音识别，音频不出本机），可切换双语 / 中文 / 原文显示，带精读和 AI 问答；AI 功能用自己的模型服务（DeepSeek 等国内服务或 Ollama 本机模型）。2026-11 新发布，Windows 安装包暂未签名 |
 
 ## 词汇和语料数据
 
