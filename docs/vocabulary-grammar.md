@@ -26,7 +26,7 @@
 | 资源 | 说明 |
 | --- | --- |
 | [Anki](https://apps.ankiweb.net/) | 间隔重复记忆工具，适合长期背词 |
-| [Anki 牌组选项：FSRS](https://docs.ankiweb.net/deck-options.html) | 新版 Anki 内置 FSRS 调度算法，在牌组选项中开启。“期望记忆率”默认 90%：调低复习量明显减少但忘得更多，调高则复习量快速增加。一般保持默认，考前冲刺再适当调高 |
+| [Anki 牌组选项：FSRS](https://docs.ankiweb.net/manual/deck-options) | 新版 Anki 内置 FSRS 调度算法，在牌组选项中开启。“期望记忆率”默认 90%：调低复习量明显减少但忘得更多，调高则复习量快速增加。一般保持默认，考前冲刺再适当调高 |
 | [5mdld/anki-english-mwld-decks](https://github.com/5mdld/anki-english-mwld-decks)（原 anki-english-60k-decks） | 大型英语词汇 Anki 牌组 |
 | [zyronon/TypeWords](https://github.com/zyronon/TypeWords) | 开源词汇和文章练习工具，适合边敲边记 |
 
