@@ -31,3 +31,5 @@ https://english-e-reader\.net/.*
 https://www\.gutenberg\.org/.*
 # Internet TESL Journal 对话问题库：2026-11-23 起连接超时，浏览器也打不开，原因不明（见 ROADMAP 持续跟踪）；恢复后删除本行
 http://iteslj\.org/.*
+# YouTube：2026-12-02 起对 GitHub Actions 的请求一律报 HTTP/2 协议错误（重跑仍失败；11-30 前正常），浏览器打开正常（Rachel's English、Google TechTalks 频道已核对）；恢复后删除本行
+^https://www\.youtube\.com/
