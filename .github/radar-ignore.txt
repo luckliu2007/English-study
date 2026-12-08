@@ -24,3 +24,5 @@ o-Sakurajimamai-o/cet-practice
 rolazd/xiaoai-doubao
 # 2026-11-22：自托管 AI 语言学习平台，课程内容由大模型生成，部署需要 Docker 和 GPU 或云端语音 API；有人工审校的课程或面向中文使用者的托管版后可重新评估
 artcc/freelingo
+# 2026-12-08：儿童英语阅读 PWA（CC BY-NC-SA 4.0，离线、无广告），但本仓库面向中文成人自学者、尚无少儿板块；90 篇课文的作者和来源未说明，朗读音频由 TTS 生成、作者自述尚未经英语教师逐句听校。增设少儿或亲子板块时可重新评估
+xckevin/magic-english-buddy
