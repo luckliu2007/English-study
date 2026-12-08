@@ -7,6 +7,8 @@
 [![Issues](https://img.shields.io/github/issues/luckliu2007/English-study)](https://github.com/luckliu2007/English-study/issues)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/luckliu2007/English-study/pulls)
 
+**简体中文** · [English](README.en.md)
+
 面向中文学习者的英语学习资源库。这里不追求把链接堆满，而是把能长期使用的高质量资源按场景分类，配上学习路线和打卡模板，方便每天真正用起来。
 
 > A curated, actively-maintained English learning hub for Chinese speakers — organized by skill (listening / speaking / reading / writing / vocabulary), backed by schema-validated structured content (`content/*.json`), an adaptive study plan, check-in templates, and CI that validates content and checks for dead links on every push.
@@ -85,6 +87,15 @@
 ## 自适应学习闭环
 
 这个仓库现在按“测评 -> 分级 -> 训练 -> 复盘 -> 调整”的方式使用：
+
+```mermaid
+flowchart LR
+    A["入学测评<br/>判断起点"] --> B["自适应计划<br/>每天 20–35 分钟"]
+    B --> C["每日打卡<br/>记录完成度和错误"]
+    C --> D["错词错句本<br/>滚动复习"]
+    D --> E["周复盘<br/>调整下一周任务"]
+    E -->|"下一周"| B
+```
 
 1. 用 [入学测评模板](templates/placement-test.md) 判断起点。
 2. 按 [自适应学习计划](docs/adaptive-plan.md) 生成每天 20-35 分钟任务。
