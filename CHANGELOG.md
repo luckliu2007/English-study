@@ -6,6 +6,7 @@
 
 ### 变更
 
+- 2026-12-08 对标高星项目：`README.md` 的自适应学习闭环加 Mermaid 流程图、顶部加中英文切换；新增 `README.en.md`（完整英文首页）、`AGENTS.md`（给 AI 编程智能体和贡献者的项目约定）、`.editorconfig`
 - 2026-11-29 链接维护：通义已更名千问，`docs/ai-english.md` 改用新名称和 qianwen.aliyun.com；Anki 牌组选项文档、Notion、贡献者公约的链接改为跳转后的最终地址；链接检查把 github.com 的 blob 链接改到 raw.githubusercontent.com 检查
 - 2026-11-29 `docs/github-projects.md`：AI 听说工具新增 subcast（“声渡”，播客 / YouTube 双语字幕与精读，2026-11 发布）
 - 2026-11-11 `CODE_OF_CONDUCT.md`：升级到贡献者公约 3.0 官方中文译文；举报方式改为 GitHub 的举报功能（原文写的“通过 Issues 私信”无法实现）
