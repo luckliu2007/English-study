@@ -6,6 +6,7 @@
 
 ### 变更
 
+- 2026-12-08 `docs/tools.md`：移除青简 Qingjian。它的 GitHub 组织和源码仓库已删除（2026-12-08 访问返回 404），官网的 GitHub 链接和安装包下载地址随之失效，只剩网盘里未签名的安装包，无法再核实“开源”这一点。源码仓库恢复后可重新收录
 - 2026-12-08 对标高星项目：`README.md` 的自适应学习闭环加 Mermaid 流程图、顶部加中英文切换；新增 `README.en.md`（完整英文首页）、`AGENTS.md`（给 AI 编程智能体和贡献者的项目约定）、`.editorconfig`
 - 2026-11-29 链接维护：通义已更名千问，`docs/ai-english.md` 改用新名称和 qianwen.aliyun.com；Anki 牌组选项文档、Notion、贡献者公约的链接改为跳转后的最终地址；链接检查把 github.com 的 blob 链接改到 raw.githubusercontent.com 检查
 - 2026-11-29 `docs/github-projects.md`：AI 听说工具新增 subcast（“声渡”，播客 / YouTube 双语字幕与精读，2026-11 发布）
